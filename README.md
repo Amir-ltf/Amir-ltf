@@ -6,6 +6,10 @@
 
 At **Oskar General Trading LLC**, I work on both sides of an online store. I design the pages customers use, and I run the wholesale platform after launch.
 
+## Work with me
+
+I’m interested in partnerships with brands and agencies building Odoo storefronts or B2B ordering experiences. [Email me about a project](mailto:lotfalizadehamirhossein@gmail.com?subject=E-commerce%20partnership) with your store URL, what customers are trying to do and where they get stuck.
+
 ## Oskar B2B
 
 I built the entire [Oskar B2B](https://oskarb2b.com/) frontend independently using AI-assisted development. As the platform’s sole primary administrator, I see how the interface works in daily use. A reseller with a specific SKU in mind needs a different path from someone comparing products for the first time.
